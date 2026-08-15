@@ -1,3 +1,5 @@
+
+
 # re-gh2 - Guitar Hero II Recompiled
 
 > [!IMPORTANT]
@@ -13,7 +15,7 @@ Recompiled using the [ReXGlue SDK](https://github.com/rexglue/rexglue-sdk)
 1. Run cmake configure
 1. Run gh2test_codegen utility target from cmake
 1. Run cmake build for gh2test
-1. Launch with first argument pointing to the assets folder
+1. Launch the built `gh2test` executable with the path to the `assets` folder as the first argument
 
 # Videos
 ## [Gameplay test (youtube)](https://www.youtube.com/watch?v=2K6Op-ssJJ4)
